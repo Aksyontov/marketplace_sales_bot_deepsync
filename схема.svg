@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" role="img" height="1477" viewBox="0 0 700 1477">
+  <style>text{font-family:Arial,Helvetica,sans-serif;fill:#16263b}.body{font-size:20px}.heading{font-size:24px;font-weight:700}.arrow{fill:none;stroke:#536a85;stroke-width:2.2}</style>
+  <rect x="1" y="1" width="698" rx="18" fill="#f3f6fa" stroke="#dbe4ed" height="1475" />
+  <rect x="26" y="24" width="648" height="113" rx="11" fill="#eaf3ff" stroke="#a9c5e7" />
+  <text class="heading" x="43" y="58">Запуск программы</text>
+  <text class="body" x="43" y="87">Владелец бота указывает токен и запускает bot.py на</text>
+  <text class="body" x="43" y="115">компьютере или в Amvera.</text>
+  <path class="arrow" d="M350 138 V159 M345 153 L350 159 L355 153" />
+  <rect x="26" y="162" width="648" height="113" rx="11" fill="#ffffff" stroke="#c7d7e6" />
+  <text class="heading" x="43" y="196">Менеджер открывает чат</text>
+  <text class="body" x="43" y="225">В Telegram менеджер находит бота и нажимает</text>
+  <text class="body" x="43" y="253">«Запустить».</text>
+  <path class="arrow" d="M350 276 V297 M345 291 L350 297 L355 291" />
+  <rect x="26" y="300" width="648" height="141" rx="11" fill="#ffffff" stroke="#c7d7e6" />
+  <text class="heading" x="43" y="334">Загрузка данных</text>
+  <text class="body" x="43" y="363">В чат можно закинуть Excel или CSV документ либо</text>
+  <text class="body" x="43" y="391">отправить ссылку на Google Таблицу, доступную всем в</text>
+  <text class="body" x="43" y="419">режиме читателя</text>
+  <path class="arrow" d="M350 442 V463 M345 457 L350 463 L355 457" />
+  <rect x="26" y="466" width="648" height="205" rx="11" fill="#ffffff" stroke="#c7d7e6" />
+  <text class="heading" x="43" y="500">Проверка данных</text>
+  <text class="body" x="43" y="529">Бот проверяет, в наличие ли все нужные столбцы и</text>
+  <text class="body" x="43" y="557">корректно ли они заполнены</text>
+  <text class="body" x="43" y="593">Если в файле есть ошибка, бот напишет, что исправить.</text>
+  <text class="body" x="43" y="621">Сводку можно сделать только по прошедшей все проверки</text>
+  <text class="body" x="43" y="649">таблице. Если такой нет — по учебному образцу</text>
+  <path class="arrow" d="M350 672 V693 M345 687 L350 693 L355 687" />
+  <rect x="26" y="696" width="648" height="205" rx="11" fill="#ffffff" stroke="#c7d7e6" />
+  <text class="heading" x="43" y="730">Настройка сигналов и дат</text>
+  <text class="body" x="43" y="759">Если настройки по умолчанию не подходят, менеджер может</text>
+  <text class="body" x="43" y="789">настроить, какие сигналы нужно искать в сводке, какие</text>
+  <text class="body" x="43" y="819">значения показателей считать критическими, а также</text>
+  <text class="body" x="43" y="849">значения за какие даты сравнивать и с каким именно</text>
+  <text class="body" x="43" y="879">периодом</text>
+  <path class="arrow" d="M350 902 V923 M345 917 L350 923 L355 917" />
+  <rect x="26" y="926" width="648" height="269" rx="11" fill="#ffffff" stroke="#c7d7e6" />
+  <text class="heading" x="43" y="960">Подготовка сводки</text>
+  <text class="body" x="43" y="989">Если проверка выявила критические сигналы, бот вернется</text>
+  <text class="body" x="43" y="1017">со сводкой</text>
+  <text class="body" x="43" y="1053">Бот перечислит товары, на которые стоит обратить</text>
+  <text class="body" x="43" y="1081">внимание. Для каждого он объяснит, что произошло,</text>
+  <text class="body" x="43" y="1109">и что проверить. Срочные товары будут первыми.</text>
+  <text class="body" x="43" y="1145">Если по выбранным проверкам замечаний нет, бот это</text>
+  <text class="body" x="43" y="1173">укажет</text>
+  <path class="arrow" d="M350 1196 V1217 M345 1211 L350 1217 L355 1211" />
+  <rect x="26" y="1220" width="648" height="233" rx="11" fill="#eaf3ff" stroke="#a9c5e7" />
+  <text class="heading" x="43" y="1254">Хранение данных</text>
+  <text class="body" x="43" y="1283">Бот отвечает в том чате, где менеджер запросил сводку.</text>
+  <text class="body" x="43" y="1311">Она остаётся в переписке, и к ней можно вернуться</text>
+  <text class="body" x="43" y="1339">позже.</text>
+  <text class="body" x="43" y="1375">Таблица и настройки сохраняются в приложении, поэтому</text>
+  <text class="body" x="43" y="1403">для следующей сводки достаточно лишь выбрать даты и</text>
+  <text class="body" x="43" y="1431">целевые сигналы</text>
+</svg>
